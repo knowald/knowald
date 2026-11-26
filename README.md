@@ -11,6 +11,7 @@
 
 | Project | What it does |
 |---|---|
+| **[ha-hearth](https://github.com/knowald/ha-hearth)** | Home Assistant dashboard for wall tablets, phones and desktops, with a visual editor and day/night themes. |
 | **[ha-fusion](https://github.com/knowald/ha-fusion)** | Maintained continuation of a fast, drag-and-drop dashboard for Home Assistant. |
 | **[ha-hypertree](https://github.com/knowald/ha-hypertree)** | Real-time, interactive map of Home Assistant areas, devices, entities, and automations. |
 | **[ha-mova-litterbox](https://github.com/knowald/ha-mova-litterbox)** | Home Assistant integration for the MOVA MeowgicPod smart litter box. |
@@ -23,6 +24,7 @@
 | **[lazyhap](https://github.com/knowald/lazyhap)** | Terminal UI for monitoring and operating HAProxy. |
 | **[digga](https://github.com/knowald/digga)** | DNS propagation checks across global resolvers, with fewer flags and more ✨ loading bar ✨. |
 | **[cmon](https://github.com/knowald/cmon)** | Finds running Claude Code sessions and jumps directly to their tmux windows. |
+| **[sops.nvim](https://github.com/knowald/sops.nvim)** | Edit SOPS-encrypted files in Neovim. Decrypts on open, re-encrypts on `:w` through `sops edit`. |
 
 ### Terminal distractions
 
@@ -36,3 +38,4 @@
 | Project | What it does |
 |---|---|
 | **[Itsycal](https://github.com/knowald/Itsycal)** | A fork of the macOS menu bar calendar with a translucent glass visual refresh. |
+| **[Bonk](https://github.com/knowald/Bonk)** | A ball on a rope that hangs over your desktop. Swing it, fling it, or shoot hoops. |
